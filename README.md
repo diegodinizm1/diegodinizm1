@@ -19,37 +19,39 @@
 
 ---
 
-Desenvolvedor Backend com sólida experiência no ecossistema Spring, focado em construir APIs RESTful robustas, seguras e escaláveis. Sou apaixonado por resolver problemas complexos do lado do servidor e transformar regras de negócio em código limpo e eficiente.
+Sou um **Engenheiro de Software Fullstack** apaixonado por construir soluções web de ponta a ponta. Tenho forte base no ecossistema Java (Spring Boot) e no desenvolvimento de interfaces modernas (Angular/React), focando sempre em entregar aplicações robustas, escaláveis e com alto desempenho.
 
-Atualmente, estou aprimorando minhas habilidades em arquitetura de sistemas e explorando o potencial de IA com Spring AI para criar soluções mais inteligentes.
+Acredito que a tecnologia deve servir para resolver problemas reais. Por isso, valorizo muito a **Qualidade de Código**, implementando arquiteturas limpas, suítes de testes rigorosas (TDD/BDD) e automações de CI/CD (Docker, GitHub Actions, Flyway) para garantir entregas com excelência e zero downtime.
+
+Atualmente, estou me aprofundando em arquitetura de microsserviços, integrações em ambientes Cloud e explorando soluções impulsionadas por IA para tornar os sistemas mais inteligentes.
 
 ### 🛠️ Minhas Stacks & Ferramentas
 
-**Backend:**
+**Backend & Dados:**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,maven,hibernate,postgres,redis,idea,git" />
+    <img src="https://skillicons.dev/icons?i=java,spring,maven,hibernate,postgres,mongodb,redis" />
   </a>
 </p>
 
 **Frontend:**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,vite,vscode" />
+    <img src="https://skillicons.dev/icons?i=ts,js,angular,react,html,css,vite" />
   </a>
 </p>
 
-**DevOps & Cloud:**
+**DevOps, Qualidade & Cloud:**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,githubactions,aws,render" />
+    <img src="https://skillicons.dev/icons?i=docker,githubactions,aws,git,idea,vscode" />
   </a>
 </p>
 
 ### 📫 Como me encontrar
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/diego-cavalcante-diniz-maia-95530828a/" target="_blank">
+  <a href="https://linkedin.com/in/diegocavalcantedinizmaia" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:diegocavalcantesb1@gmail.com" target="_blank">
