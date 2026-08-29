@@ -1,29 +1,12 @@
 ### Olá! Eu sou o Diego 👋
 
-<p align="left">
-  <a href="https://github.com/diegodinizm1">
-    <img
-      align="center"
-      src="https://github-readme-stats.vercel.app/api?username=diegodinizm1&show_icons=true&include_all_commits=true&theme=dark&hide_border=true&bg_color=0D1117"
-      alt="Estatísticas do GitHub de Diego"
-    />
-  </a>
-  <a href="https://github.com/diegodinizm1">
-    <img
-      align="center"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=diegodinizm1&layout=compact&theme=dark&hide_border=true&bg_color=0D1117"
-      alt="Linguagens Mais Usadas por Diego"
-    />
-  </a>
-</p>
-
 ---
 
-Sou um **Engenheiro de Software Fullstack** apaixonado por construir soluções web de ponta a ponta. Tenho forte base no ecossistema Java (Spring Boot) e no desenvolvimento de interfaces modernas (Angular/React), focando sempre em entregar aplicações robustas, escaláveis e com alto desempenho.
+Sou desenvolvedor fullstack, trabalho principalmente com Java/Spring Boot no backend e Angular no frontend. No dia a dia isso significa construir APIs RESTful, modelar banco de dados relacional, escrever testes automatizados e transformar protótipos do Figma em telas responsivas.
 
-Acredito que a tecnologia deve servir para resolver problemas reais. Por isso, valorizo muito a **Qualidade de Código**, implementando arquiteturas limpas, suítes de testes rigorosas (TDD/BDD) e automações de CI/CD (Docker, GitHub Actions, Flyway) para garantir entregas com excelência e zero downtime.
+Já passei pela DRC Consultoria TI, implementando endpoints REST de alta disponibilidade, padronizando contratos de API com OpenAPI/Swagger e automatizando migrações de banco (Flyway) sem downtime. Antes disso, trabalhei como freelancer entregando soluções fullstack pra clientes, sempre com boa cobertura de testes (JUnit/Mockito, mais de 85%) e tudo rodando em Docker.
 
-Atualmente, estou me aprofundando em arquitetura de microsserviços, integrações em ambientes Cloud e explorando soluções impulsionadas por IA para tornar os sistemas mais inteligentes.
+Também estudo Ciência da Computação na UFC, onde lidero o desenvolvimento do Aprova UFC, um cursinho pré-vestibular gratuito, e mantenho o OdontoFlow, um SaaS multi-tenant para clínicas odontológicas que construí do zero.
 
 ### 🛠️ Minhas Stacks & Ferramentas
 
